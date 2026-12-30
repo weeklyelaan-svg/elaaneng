@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://en.elaannews.in/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://en.elaannews.in/</loc>
+</url>
+<url>
+<loc>https://en.elaannews.in/graveyards-will-go-to-pakistan-yogi-adityanaths-one-statement-that-set-up-politics-on-fire/</loc>
+<lastmod>2026-12-30T12:50:00+05:30</lastmod>
+<image:image>
+<image:loc>https://en.elaannews.in/media/posts/2/980a5f2c-969e-4396-adbc-7de6eb0c2cdb.webp</image:loc>
+<image:title><![CDATA[Graveyards Will Go to Pakistan!]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://en.elaannews.in/will-ai-now-deliver-justice-for-us-delhi-high-courts-landmark-ruling/</loc>
+<lastmod>2026-12-30T12:24:44+05:30</lastmod>
+<image:image>
+<image:loc>https://en.elaannews.in/media/posts/1/f4934820-c2a8-4610-927d-235d189bccc5-1.webp</image:loc>
+<image:title><![CDATA[Will AI Now Deliver Justice for Us?]]></image:title>
+</image:image>
+</url>
+</urlset>
